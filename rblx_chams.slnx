@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="rblx_chams/rblx_chams.vcxproj" Id="4a6bc1dc-94cc-4a84-9eca-bb1b10a2923e" />
+</Solution>
