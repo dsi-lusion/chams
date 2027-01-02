@@ -94,3 +94,4 @@ std::string rtti::get_rtti_name(uintptr_t object_addr, bool format) {
         return "";
     return format ? format_rtti_name(raw) : raw;
 }
+// This is the only file that's all AI made
